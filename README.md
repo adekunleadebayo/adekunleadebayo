@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi, I'm Adekunle 👋
 
-<!--
-**adekunleadebayo/adekunleadebayo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an MSc Neurocognitive Psychology student at the University of Oldenburg with interests in Python, data analysis, machine learning, neurotechnology, and human-centered technology.
 
-Here are some ideas to get you started:
+## 🔬 Current Focus
+- Python programming
+- Data analysis
+- EEG and fNIRS research
+- Machine learning
+- Open-source contribution
+- Human factors and health technology
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tools & Skills
+- Python
+- MATLAB
+- R
+- SPSS
+- Jupyter Notebook
+- VS Code
+- EEG / fNIRS
+- Statistical analysis
+- Machine learning
+
+## 📚 Currently Learning
+- Python through ReDI School
+- Git and GitHub
+- Open-source development
+
+## 🚀 Interests
+I'm particularly interested in projects involving:
+
+- Scientific computing
+- Data analysis
+- AI and machine learning
+- Health technology
+- Neurotechnology
+- Human-centered systems
+- Open-source software
+
+## 🤝 Open to
+Open-source mentorships, collaborative projects, and opportunities where I can continue developing my technical and research skills.
